@@ -1,46 +1,25 @@
-## 👋 Hi, I’m Carlos Espinoza
+# 👋 Hi, I’m Carlos Espinoza
 
-Staff Software Engineer with 7+ years of experience designing and operating cloud-native, event-driven platforms.  
-I specialize in **AWS serverless architectures**, **data platforms**, and **scalable backend systems**, with a strong focus on reliability, cost efficiency, and developer enablement.
-
-Currently working **remote-first**, owning and evolving production-critical systems that process high-volume event streams and power near real-time analytics.
+### ☁️ Staff Software Engineer | Full-Stack | AWS & GCP
 
 ---
 
-### 🧠 What I work on
-
-- **Event-driven architectures** on AWS (EventBridge, SQS, SNS, Lambda, Step Functions)
-- **Data platforms & analytics pipelines** (S3 data lakes, Athena, Iceberg, Redshift Serverless)
-- **Infrastructure as Code** using AWS CDK
-- **Platform engineering**: reusable primitives, monorepos, and opinionated architectures
-- **Operational excellence**: DLQs, retries, alarms, incident response, and system resilience
-
----
-
-### 🛠 Tech Stack
-
-- **Languages:** TypeScript, Python, JavaScript, SQL  
-- **Cloud:** AWS (Serverless, CDK, EventBridge, SQS, SNS, Step Functions, S3, Athena)  
-- **Backend:** Node.js, GraphQL  
-- **Data:** S3 Data Lakes, Athena, Iceberg, Redshift Serverless  
-- **DevEx:** AWS CDK, Monorepos (Turborepo), CI/CD  
-- **Frontend:** React (when product-facing work is needed)
+## 🚀 Tech Stack
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge)
+![GCP](https://img.shields.io/badge/-GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Turborepo](https://img.shields.io/badge/-Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white)
 
 ---
 
-### ✍️ How I think about engineering
+## 🌎 Connect
 
-I care deeply about:
-- Designing systems that **scale without constant heroics**
-- Making **trade-offs explicit** (cost, complexity, speed)
-- Building platforms that **enable other engineers**, not slow them down
-- Treating production as a first-class concern
+📧 carlosespinoza616@gmail.com  
+💼 [LinkedIn](https://www.linkedin.com/in/carlossesspinoza/)
 
 ---
-
-### 📫 Get in touch
-
-- LinkedIn: https://www.linkedin.com/in/carlossesspinoza/
-- Email: carlosespinoza616@gmail.com  
-
-Remote-friendly · Open to Staff / Principal-level conversations
+*Code, cloud, and everything in between.*
